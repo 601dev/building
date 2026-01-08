@@ -1,0 +1,798 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@300,400;500;700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Rubik", sans-serif;
+}
+/* Navbar styling */
+.navbar {
+  width: 80%;
+  margin: auto;
+  height: 130px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.house img {
+  width: 15px;
+  height: 15px;
+}
+
+.navbar .left {
+  display: flex;
+  align-items: center;
+}
+.navbar .right {
+  display: flex;
+  align-items: center;
+}
+.navbar .navigations {
+  display: flex;
+  gap: 40px;
+  margin-right: 120px;
+}
+.navbar .navigations h3 {
+  font-weight: normal;
+  cursor: pointer;
+}
+.navbar button {
+  width: 96px;
+  height: 40px;
+  color: white;
+  background-color: #19bce4;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+/* Navbar styling */
+/* Hero styling */
+.hero {
+  width: 100%;
+  height: 900px;
+  background-image: url("https://images.pexels.com/photos/618079/pexels-photo-618079.jpeg?cs=srgb&dl=pexels-apasaric-618079.jpg&fm=jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.hero h1 {
+  text-align: center;
+  padding-top: 185px;
+  font-weight: 700px;
+  font-size: 64px;
+  color: #fff;
+}
+
+.hero .description {
+  text-align: center;
+  width: 622px;
+  margin: auto;
+  font-size: 20px;
+  color: #fff;
+  font-weight: 400;
+  line-height: 30px;
+  margin-top: 24px;
+}
+
+.hero .options {
+  width: 80%;
+  height: 118px;
+  background-color: #fff;
+  margin: auto;
+  margin-top: 97px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.hero .options .option {
+  height: 70px;
+  flex: 1;
+  border: 0.5px solid #19bce44d;
+}
+
+.hero .options .option-1 {
+  padding: 10px;
+}
+
+.hero .options .option-1 .topside {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.hero .options .option-4 {
+  background-color: #19bce4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  cursor: pointer;
+}
+
+.topside img {
+  width: 15px;
+  height: 15px;
+  color: red;
+}
+/* Hero styling */
+/* About Us styling */
+.about-us {
+  width: 100%;
+  height: 900px;
+  background-color: white;
+  display: flex;
+}
+
+.furniture-specialize {
+  width: 80%;
+  height: 606px;
+  background-position: center;
+  margin: auto;
+  margin-top: 120px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.furniture {
+  width: 920px;
+  height: 561px;
+  background-image: url("https://jarfurniture.com.au/cdn/shop/files/JARCASSISBRS-HIGHRES.jpg?v=1698638462");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-left: 0px;
+}
+
+.specialize {
+  width: 920px;
+  height: 561px;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-us-top {
+}
+
+.about-us-down {
+  display: flex;
+  background-color: white;
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.free-best {
+  padding-top: 20px;
+  padding-left: 44px;
+  display: flex;
+}
+
+.about-us-top h1 {
+  font-weight: 400px;
+  font-size: 20px;
+  padding-left: 44px;
+  line-height: 27px;
+  color: #02012b;
+}
+
+.about-us-top .description {
+  font-weight: 700px;
+  font-size: 48px;
+  padding-left: 44px;
+  color: #222222;
+}
+
+.about-us-top .description-down {
+  font-weight: 400px;
+  font-size: 20px;
+  padding-left: 44px;
+  color: #555555;
+  padding-top: 24px;
+}
+
+.about-us-down .free h1 {
+  font-weight: 500px;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #02012b;
+}
+.about-us-down .best h1 {
+  font-weight: 500px;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #02012b;
+}
+.free img {
+  margin-bottom: 20px;
+  width: 40px;
+  height: 40px;
+}
+
+.best img {
+  margin-bottom: 20px;
+  width: 40px;
+  height: 40px;
+}
+
+.about-us-button button {
+  width: 96px;
+  height: 40px;
+  color: white;
+  background-color: #10aeb4;
+  border-radius: 8px;
+  border: none;
+  margin-left: 45px;
+  margin-top: 30px;
+}
+/* About Us styling */
+
+/* What are you looking for? */
+.what-are-you-looking-for {
+  width: 100%;
+  height: 900px;
+  background-color: #f8fdfe;
+}
+.what-are-you-looking-for h3 {
+  font-weight: 700px;
+  font-size: 48px;
+  padding-left: 144px;
+  margin-top: 120px;
+  color: #222222;
+}
+
+.buildings-four-items {
+  width: 80%;
+  height: 606px;
+  background-position: center;
+  margin: auto;
+  margin-top: 120px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.buildings {
+  width: 920px;
+  height: 561px;
+  background-image: url("https://media.cnn.com/api/v1/images/stellar/prod/200310023921-dubai-buildings-skyline.jpg?q=w_3000,h_1688,x_0,y_0,c_fill");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-left: 0px;
+  margin-right: 51px;
+}
+
+.four-items {
+  width: 920px;
+  height: 561px;
+  flex-direction: column;
+}
+
+.same-four-items h1 {
+  font-size: 20px;
+  color: #222222;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.same-four-items {
+  width: 541px;
+  height: 118px;
+  padding-top: 24px;
+  padding-bottom: 6px;
+  background-color: #ffffff;
+  display: flex;
+  margin-bottom: 30px;
+}
+.same-four-items img {
+  padding: 20 20 20 20;
+}
+/* What are you looking for? */
+/* Most Popular Places */
+.most-popular-places {
+  width: 100%;
+  height: 900px;
+  background-color: white;
+}
+.most-popular-places h3 {
+  text-align: center;
+  padding-top: 185px;
+  font-weight: 700px;
+  font-size: 64px;
+  color: black;
+}
+.most-description {
+  text-align: center;
+  width: 622px;
+  margin: auto;
+  font-size: 20px;
+  color: #555555;
+  font-weight: 400;
+  margin-top: 16px;
+}
+
+.bangladesh-four-countries {
+  width: 80%;
+  height: 540px;
+  background-position: center;
+  margin: auto;
+  margin-top: 40px;
+  display: flex;
+}
+
+.bangladesh {
+  background-image: url("https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/16/b2/fe/ahsan-monjil.jpg?w=600&h=400&s=1");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 370px;
+  height: 540px;
+  padding-left: 20px;
+  margin-right: 15px;
+  flex: 1;
+}
+.glassbangladesh {
+  font-weight: 500px;
+  font-size: 24px;
+  width: 200px;
+  height: 88px;
+  color: #ffffff;
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(1.4px);
+  -webkit-backdrop-filter: blur(1.4px);
+  padding-left: 37px;
+  margin-top: 340px;
+  margin-left: 85px;
+  padding-top: 12px;
+}
+
+.bangladeshdn {
+  font-weight: 400px;
+  font-size: 20px;
+  color: #dddddd;
+}
+
+.four-countries {
+  display: flex;
+  flex: 2;
+  flex-direction: column;
+}
+
+.country-up {
+  flex: 1;
+  display: flex;
+}
+.country-1 {
+  background-image: url("https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/royal/data/ports/tokyo-japan/things-to-do/tokyo-japan-geishas-at-sensoji-temple.jpg?$472x300$");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 370px;
+  height: 255px;
+  flex: 1;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+}
+.japanglass {
+  font-weight: 500px;
+  font-size: 24px;
+  width: 200px;
+  height: 88px;
+  color: #ffffff;
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(1.4px);
+  -webkit-backdrop-filter: blur(1.4px);
+  margin-top: 143px;
+  margin-left: 85px;
+  padding-left: 67px;
+}
+
+.japandn {
+  font-weight: 400px;
+  font-size: 20px;
+  color: #dddddd;
+}
+
+.country-2 {
+  background-image: url("https://i.natgeofe.com/k/8dc7401d-fac9-43c5-a6d4-d056401f7779/kuala-lumpur.jpg?wp=1&w=1084.125&h=721.875");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 370px;
+  height: 255px;
+  flex: 1;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+}
+
+.glassmalaysia {
+  font-weight: 500px;
+  font-size: 24px;
+  width: 200px;
+  height: 88px;
+  color: #ffffff;
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(1.4px);
+  -webkit-backdrop-filter: blur(1.4px);
+  margin-top: 143px;
+  margin-left: 85px;
+  padding-left: 67px;
+}
+
+.malaysiadn {
+  font-weight: 400px;
+  font-size: 20px;
+  color: #dddddd;
+}
+
+.country-down {
+  flex: 1;
+  display: flex;
+}
+
+.country-3 {
+  background-image: url("https://image.urlaubspiraten.de/4x3/image/upload/v1603987364/mediavault_images/big_ben_london_city_trip_lk35rm.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 370px;
+  height: 255px;
+  flex: 1;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.glasslondon {
+  font-weight: 500px;
+  font-size: 24px;
+  width: 200px;
+  height: 88px;
+  color: #ffffff;
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(1.4px);
+  -webkit-backdrop-filter: blur(1.4px);
+  margin-top: 143px;
+  margin-left: 85px;
+  padding-left: 67px;
+}
+
+.londondn {
+  font-weight: 400px;
+  font-size: 20px;
+  color: #dddddd;
+}
+.country-4 {
+  background-image: url("https://www.islamicity.org/wp-content/plugins/blueprint-timthumb/timthumb.php?src=https://media.islamicity.org/wp-content/uploads/2017/03/AdobeStock_12502528.jpeg&w=1200&h=675&q=100&zc=1");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 370px;
+  height: 255px;
+  flex: 1;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.glassindia {
+  font-weight: 500px;
+  font-size: 24px;
+  width: 200px;
+  height: 88px;
+  color: #ffffff;
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(1.4px);
+  -webkit-backdrop-filter: blur(1.4px);
+  margin-top: 143px;
+  margin-left: 85px;
+  padding-left: 67px;
+}
+
+.indiadn {
+  font-weight: 400px;
+  font-size: 20px;
+  color: #dddddd;
+}
+/* Most Popular Places */
+/* Who Choose Us */
+.who-choose-us {
+  width: 100%;
+  height: 900px;
+  background-color: #f8fdfe;
+  display: flex;
+}
+.who-choose {
+  width: 1440px;
+  height: 550px;
+  margin-top: 120px;
+  margin-bottom: 120px;
+  margin-left: 135px;
+  display: flex;
+}
+.who-choose-us h3 {
+  font-weight: 700px;
+  font-size: 48px;
+  padding-left: 44px;
+  margin-top: 120px;
+  color: #222222;
+}
+
+.who-dscp {
+  text-align: left;
+  width: 622px;
+  margin: auto;
+  font-size: 20px;
+  color: black;
+  font-weight: 400;
+  line-height: 30px;
+  margin-top: 24px;
+  margin-left: 44px;
+  padding-right: 40px;
+}
+
+.man-woman {
+  width: 673px;
+  height: 550px;
+  background-image: url("https://img.freepik.com/premium-photo/business-man-woman-working-together-office_23-2149206543.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-left: 30px;
+}
+
+.left-whp button {
+  width: 96px;
+  height: 40px;
+  color: white;
+  background-color: #10aeb4;
+  border-radius: 8px;
+  border: none;
+  margin-left: 47px;
+  margin-top: 30px;
+}
+/* Who Choose Us */
+
+/* What People Say */
+.what-people-say {
+  width: 100%;
+  height: 720px;
+  background-color: #fff8f7;
+}
+.what-people-say h3 {
+  text-align: center;
+  padding-top: 96px;
+  font-weight: 700px;
+  font-size: 48px;
+  color: #222222;
+}
+.what-people-say-dscp {
+  text-align: center;
+  padding-top: 16px;
+}
+.container {
+  width: 100%;
+  max-width: 1440px;
+  height: 400px;
+  margin: auto;
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+}
+.item-1 {
+  flex-direction: column;
+  font-weight: bold;
+  color: black;
+  display: flex;
+  background-color: #ffffff;
+}
+.item-1 img {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  margin-left: 140px;
+  margin-top: 20px;
+}
+.johon {
+  padding-top: 30px;
+  margin-left: 135px;
+}
+.johon-comment {
+  text-align: center;
+  margin: auto;
+  font-size: 20px;
+  color: black;
+  font-weight: 400;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.item-2 {
+  flex-direction: column;
+  font-weight: bold;
+  color: black;
+  display: flex;
+  background-color: #ffffff;
+}
+
+.item-2 img {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  margin-left: 140px;
+  margin-top: 20px;
+}
+.johon {
+  padding-top: 30px;
+  margin-left: 135px;
+}
+.johon-comment {
+  text-align: center;
+  margin: auto;
+  font-size: 20px;
+  color: black;
+  font-weight: 400;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.item-3 {
+  flex-direction: column;
+  font-weight: bold;
+  color: black;
+  display: flex;
+  background-color: #ffffff;
+}
+
+.item-3 img {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  margin-left: 140px;
+  margin-top: 20px;
+}
+.johon {
+  padding-top: 30px;
+  margin-left: 135px;
+}
+.johon-comment {
+  text-align: center;
+  margin: auto;
+  font-size: 20px;
+  color: black;
+  font-weight: 400;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.star {
+  display: grid;
+  grid-template-columns: 15px 15px 15px 15px 15px;
+  gap: 2px;
+  padding-left: 20px;
+}
+.star img {
+  width: 15px;
+  height: 15px;
+}
+/* What People Say */
+
+/* Last Page */
+
+.daily-update {
+  width: 100%;
+  height: 800px;
+  background-color: #ffffff;
+}
+.last-page-top {
+  width: 100%;
+  height: 371px;
+}
+
+.navbar-bar {
+  width: 100%;
+  height: 120px;
+}
+
+.blue-box {
+  width: 1152px;
+  height: 251px;
+  background-color: #19bce4;
+  margin: auto;
+  align-items: center;
+  border-radius: 20px;
+}
+
+.for-daily-update-sub-now {
+  font-weight: 700px;
+  font-size: 40px;
+  color: #ffffff;
+  padding-left: 290px;
+  padding-top: 48px;
+  padding-bottom: 40px;
+}
+.enter-your-mail {
+  width: 60%;
+  height: 70px;
+  background-color: #fff;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  padding-bottom: 0px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.enter-your-mail button {
+  margin-left: 550px;
+  width: 96px;
+  height: 40px;
+  color: white;
+  background-color: #10aeb4;
+  border-radius: 8px;
+  border: none;
+}
+.last-page-down {
+  background-color: #f8fdfe;
+  width: 80%;
+  height: 300px;
+  margin: auto;
+  display: grid;
+  padding-left: 50px;
+  grid-template-columns: 329px 142px 180px 135px 145px;
+  gap: 45px;
+}
+
+.child-1 h1 {
+  font-weight: 500px;
+  font-size: 24px;
+  color: #222222;
+}
+.child-1 p {
+  padding-top: 40px;
+}
+.child-2 p {
+  padding-top: 40px;
+}
+.child-2 h2 {
+  font-weight: 500px;
+  font-size: 24px;
+  color: #222222;
+}
+
+.child-3 h3 {
+  font-weight: 500px;
+  font-size: 24px;
+  color: #222222;
+}
+
+.child-4 h4 {
+  font-weight: 500px;
+  font-size: 24px;
+  color: #222222;
+}
+
+.child-5 h1 {
+  font-weight: 500px;
+  font-size: 24px;
+  color: #222222;
+}
+/* Last Page */
